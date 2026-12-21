@@ -25,14 +25,14 @@ export function writePreview() {
   }
   fs.writeFileSync(
     'preview.html',
-    `<!doctype html><html lang="en" data-theme="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Profile / README.md</title>
+    `<!doctype html><html lang="en" data-theme="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hanh | Cybersecurity Portfolio</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e6edf3;font:14px monospace}html[data-theme=light] body{background:white;color:#24292f}
 main{max-width:960px;padding:0 12px;margin:auto}header{display:flex;align-items:center;gap:10px;padding:22px 0}strong{margin-right:auto}button{font:inherit;background:none;color:inherit;border:1px solid #84848466;border-radius:7px;padding:7px 13px;cursor:pointer}button[aria-pressed=true]{background:#e1141a;color:white;border-color:#e1141a}
 p{margin:0 0 15px;display:flex;justify-content:space-between;align-items:flex-start}picture,img{display:block;width:100%}p>*{width:100%}p:has(>:nth-child(2))>*{width:49%}p:has(>:nth-child(4))>*{width:23%}
 video{display:block;width:100%;aspect-ratio:1280/336;object-fit:cover;object-position:50% 48%;border-radius:16px}video:fullscreen{object-fit:contain;border-radius:0}
 @media(max-width:600px){p{margin-bottom:7px}header{gap:5px;font-size:12px}button{padding:6px}}
-</style><main><header><strong>README.md</strong><button id="motion">Motion</button><button id="light">Light</button><button id="dark">Dark</button></header>${html}</main>
+</style><main><header><strong>HANH — PORTFOLIO</strong><button id="motion">Motion</button><button id="light">Light</button><button id="dark">Dark</button></header>${html}</main>
 <script>
 function theme(mode){
  document.documentElement.dataset.theme=mode
