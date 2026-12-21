@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "node -e \"import('./profile/preview.mjs').then(m=>m.writePreview())\" build && mkdir -p dist && mv preview.html dist/index.html",
+  "outputDirectory": "dist"
+}
