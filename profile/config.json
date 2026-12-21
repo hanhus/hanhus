@@ -1,0 +1,80 @@
+{
+  "username": "hanhus",
+  "name": "Hanh",
+  "role": "Fourth-year cybersecurity student · SOC & Blue Team",
+  "location": "Da Nang, Vietnam",
+  "photo": "hanh.jpg",
+  "crop": null,
+  "about": [
+    ["Education", "Fourth-year cybersecurity student at Duy Tan University"],
+    [
+      "Career goal",
+      "SOC analyst focused on threat detection and incident response"
+    ],
+    ["Learning", "Linux and cloud security"],
+    ["Leadership", "Led the team that built Mini SOC with Wazuh"]
+  ],
+  "stack": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "C#",
+    "Linux",
+    "Ubuntu",
+    "Kali Linux",
+    "Windows",
+    "Wazuh",
+    "Wireshark",
+    "Burp Suite",
+    "Docker",
+    "Git",
+    "GitHub",
+    "PostgreSQL",
+    "Flask"
+  ],
+  "projects": [
+    {
+      "name": "Mini_SOC",
+      "url": "https://github.com/hanhus/Mini_SOC",
+      "description": "Led a team that built a Wazuh dashboard for Windows and Linux alerts.",
+      "language": "Python",
+      "tags": ["SIEM", "Wazuh"]
+    },
+    {
+      "name": "tool",
+      "url": "https://github.com/hanhus/tool",
+      "description": "Simulates DDoS traffic in a private lab with Telegram bot integration.",
+      "language": "Python",
+      "tags": ["Lab", "Telegram"]
+    },
+    {
+      "name": "web_exam",
+      "url": "https://github.com/hanhus/web_exam",
+      "description": "ExamShield flags suspicious activity during online exams for instructors to review.",
+      "language": "JavaScript",
+      "tags": ["Web", "Anti-cheat"]
+    },
+    {
+      "name": "little-laundry-game",
+      "url": "https://github.com/hanhus/little-laundry-game",
+      "description": "Run a laundry shop in the browser and save progress across sessions.",
+      "language": "HTML",
+      "tags": ["Node.js", "SQLite"]
+    }
+  ],
+  "links": {
+    "GitHub": "https://github.com/hanhus",
+    "Facebook": "https://www.facebook.com/myxhanhus/",
+    "Instagram": "https://www.instagram.com/tmihanhh_us/",
+    "Email": "mhanh.dtu@gmail.com"
+  },
+  "video": {
+    "title": "After hours",
+    "file": "scene.mp4",
+    "loop": "scene.webp",
+    "poster": "cover.jpg",
+    "duration": "00:11"
+  },
+  "fullName": "Than Thi My Hanh",
+  "university": "Duy Tan University"
+}
