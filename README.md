@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Python, Java, JavaScript, C#, Linux, Ubuntu, Kali Linux, Windows, Wazuh, Wireshark, Burp Suite, Docker, Git, GitHub, PostgreSQL, Flask" src="profile/cards/stack-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img width="49%" alt="Sample data. commits 568, prs 46, issues 18, stars 92, repos 14" src="profile/cards/activity-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data. Languages Python 38%, JavaScript 26%, Java 17%, Luau 12%, CSS 7%" src="profile/cards/languages-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img width="49%" alt="commits 71, prs 0, issues 0, stars 6, repos 5" src="profile/cards/activity-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages HTML 44%, Python 35%, JavaScript 15%, CSS 5%, PowerShell 1%, Other 0%" src="profile/cards/languages-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="Sample data. 1505 contributions • Current streak 7 days • Longest 23 days" src="profile/cards/streak-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="76 contributions • Current streak 1 days • Longest 4 days" src="profile/cards/streak-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Featured projects" src="profile/cards/projects-light.svg"></picture></p>
 
