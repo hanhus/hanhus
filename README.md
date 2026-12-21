@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Python, Java, JavaScript, C#, Linux, Ubuntu, Kali Linux, Windows, Wazuh, Wireshark, Burp Suite, Docker, Git, GitHub, PostgreSQL, Flask" src="profile/cards/stack-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img width="49%" alt="commits 71, prs 0, issues 0, stars 6, repos 5" src="profile/cards/activity-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages HTML 44%, Python 35%, JavaScript 15%, CSS 5%, PowerShell 1%, Other 0%" src="profile/cards/languages-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img width="49%" alt="commits 73, prs 0, issues 0, stars 6, repos 5" src="profile/cards/activity-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages HTML 44%, Python 35%, JavaScript 15%, CSS 5%, PowerShell 1%, Other 0%" src="profile/cards/languages-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="76 contributions • Current streak 1 days • Longest 4 days" src="profile/cards/streak-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="78 contributions • Current streak 1 days • Longest 4 days" src="profile/cards/streak-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Featured projects" src="profile/cards/projects-light.svg"></picture></p>
 
